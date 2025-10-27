@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/main_css/main.css"> 
+    <script src="/main_js/mustache.min.js"></script>
+    <title>Rozetka copy</title>
+</head>
+<body>
+    <template id="userCardTemplate">
+        <div class="user-card">
+            <img id="acer" src="{{acer}}" alt="laptop"> 
+            <h2>{{name}}</h2>
+            <img id="stars" src="{{stars}}" alt="stars">
+            <p>{{price}} ₴</p>
+            <img id="buy" src="{{buy}}" alt="buy">
+        </div>
+    </template>
+
+    <script src="/main_js/main.js"></script>
+</body>
+</html>
